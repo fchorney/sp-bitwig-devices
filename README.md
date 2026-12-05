@@ -13,6 +13,7 @@ Native devices for Bitwig Studio, loaded with [Patchbay](https://github.com/shab
 | [Sym EQ-5](Bitwig-6.1.7/Sym%20EQ-5.bwdevice) | Audio FX | EQ-5, then an FX chain, then the mirrored EQ-5 that undoes the EQ, so the effects work on the EQ'd signal and the EQ itself is cancelled. LUFS Learn on the output gain. | [Preview](previews/sym-eq-5.png) |
 | [Sub Releaser](Bitwig-6.1.7/Sub%20Releaser.bwdevice) | Note FX | For mono bass and sub lines: when a note starts less than the synth's release time after the previous one ended, the previous note is ended that much earlier, so its release finishes before the next note. Overlapping (legato) notes are left alone. A note scope shows the notes and where they were cut. | [Preview](previews/sub-releaser.png) |
 | [Overlap Killer](Bitwig-6.1.7/Overlap%20Killer.bwdevice) | Utility | For drums and other hits that must not overlap: fades this sound out so it is silent exactly when another sound starts, and keeps it silent until this sound plays again. The other sound is found by its notes (MIDI) or its audio; a flam tolerance lets near-simultaneous hits through. Shows the fade curve and a scope of the cuts. | [Preview](previews/overlap-killer.png) |
+| [Duckman](Bitwig-6.1.7/Duckman.bwdevice) | Utility | For bass and sub under a kick or snare: ducks this track around each hit, starting before it (Pre-release) so the gain is lowest exactly when the hit is heard, then holds and comes back (Hold, Decay), with curve shapes and velocity-driven depth. Hits come from notes (MIDI) or audio. A sample-fast ring mod driven by the hit's waveform can carve out the low end under each cycle. The expand button shows a snapshot of the last hit: the duck curve, the hit and this track after the device. | [Preview](previews/duckman.png) |
 
 ## Install
 
@@ -54,3 +55,4 @@ then replaces the device's settings, so add the device back and reopen without s
 | Sym EQ-5 | macOS 6.1.4: tested | macOS 6.1.7: tested |
 | Sub Releaser | macOS 6.1.4: tested | macOS 6.1.7: tested |
 | Overlap Killer | macOS 6.1.4: tested | macOS 6.1.7: tested |
+| Duckman | macOS 6.1.4: tested | macOS 6.1.7: tested |
