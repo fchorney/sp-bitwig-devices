@@ -15,6 +15,7 @@ Native devices for Bitwig Studio, loaded with [Patchbay](https://github.com/shab
 | [Overlap Killer](Bitwig-6.1.7/Overlap%20Killer.bwdevice) | Utility | For drums and other hits that must not overlap: fades this sound out so it is silent exactly when another sound starts, and keeps it silent until this sound plays again. The other sound is found by its notes (MIDI) or its audio; a flam tolerance lets near-simultaneous hits through. Shows the fade curve and a scope of the cuts. | [Preview](previews/overlap-killer.png) |
 | [Duckman](Bitwig-6.1.7/Duckman.bwdevice) | Utility | For bass and sub under a kick or snare: ducks this track around each hit, starting before it (Pre-release) so the gain is lowest exactly when the hit is heard, then holds and comes back (Hold, Decay), with curve shapes and velocity-driven depth. Hits come from notes (MIDI) or audio. A sample-fast ring mod driven by the hit's waveform can carve out the low end under each cycle. The expand button shows a snapshot of the last hit: the duck curve, the hit and this track after the device. | [Preview](previews/duckman.png) |
 | [Delta Chain](Bitwig-6.1.7/Delta%20Chain.bwdevice) | Audio FX | An FX chain that outputs only what its effects changed (their output minus the input), so you hear exactly what they add or remove. Wet Gain sets the level of that difference, Learn matches it to the input's level, and Mix blends it back with the original. Latency of the effects inside is compensated. | [Preview](previews/delta-chain.png) |
+| [Sidepiece](Bitwig-6.1.7/Sidepiece.bwdevice) | Audio FX | Multiband stereo width, 1 to 5 bands (Linkwitz-Riley or linear phase). Per band: gain, mid-to-side (reflections, decorrelate or diffuse, up to 40 ms), side width (x2 optional), depth, a phase limiter that holds back out-of-phase side (Hard, Soft, Auto), solo and bypass. Also TruePhase, output loudness matching, oversampling, Mid/Side/Delta listening, and a spectrum display with draggable split points. All width processing changes only the side signal, so the mono sum stays the same. | [Preview](previews/sidepiece.png) |
 
 ## Install
 
@@ -58,3 +59,4 @@ then replaces the device's settings, so add the device back and reopen without s
 | Overlap Killer | macOS 6.1.4: tested | macOS 6.1.7: tested |
 | Duckman | macOS 6.1.4: tested | macOS 6.1.7: tested |
 | Delta Chain | macOS 6.1.4: tested | macOS 6.1.7: tested |
+| Sidepiece | macOS 6.1.4: tested | macOS 6.1.7: tested |
