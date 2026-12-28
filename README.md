@@ -42,6 +42,13 @@ devices. The launcher chooses the build for your Bitwig version.
 (manual installs: keep the file next to the device). Without the mod the device works normally and the help view
 shows no texts.
 
+### Expanded view
+
+Sidepiece stops analysing its audio while nothing shows the display. It only knows that its expanded view is open
+through the
+[Devices: Expanded View Parameter](https://github.com/fchorney/sp-bitwig-mods/tree/main/device-expanded-view-param)
+mod. Without the mod, turn **Display** on to see the spectrum in the expanded view.
+
 ### Projects that use a device you don't have
 
 Bitwig crashes when it opens a project that uses one of these devices while the device isn't loaded (for example,
