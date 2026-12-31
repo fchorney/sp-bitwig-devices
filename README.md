@@ -16,6 +16,7 @@ Native devices for Bitwig Studio, loaded with [Patchbay](https://github.com/shab
 | [Duckman](Bitwig-6.1.7/Duckman.bwdevice) | Utility | For bass and sub under a kick or snare: ducks this track around each hit, starting before it (Pre-release) so the gain is lowest exactly when the hit is heard, then holds and comes back (Hold, Decay), with curve shapes and velocity-driven depth. Hits come from notes (MIDI) or audio. A sample-fast ring mod driven by the hit's waveform can carve out the low end under each cycle. The expand button shows a snapshot of the last hit: the duck curve, the hit and this track after the device. | [Preview](previews/duckman.png) |
 | [Delta Chain](Bitwig-6.1.7/Delta%20Chain.bwdevice) | Audio FX | An FX chain that outputs only what its effects changed (their output minus the input), so you hear exactly what they add or remove. Wet Gain sets the level of that difference, Learn matches it to the input's level, and Mix blends it back with the original. Latency of the effects inside is compensated. | [Preview](previews/delta-chain.png) |
 | [Sidepiece](Bitwig-6.1.7/Sidepiece.bwdevice) | Audio FX | Multiband stereo width, 1 to 5 bands (Linkwitz-Riley or linear phase). Per band: gain, mid-to-side (reflections, decorrelate or diffuse, up to 40 ms), side width (x2 optional), depth, a phase limiter that holds back out-of-phase side (Hard, Soft, Auto), solo and bypass. Also TruePhase, output loudness matching, oversampling, Mid/Side/Delta listening, and a spectrum display with draggable split points. All width processing changes only the side signal, so the mono sum stays the same. | [Preview](previews/sidepiece.png) |
+| [Sawmill](Bitwig-6.1.7/Sawmill.bwdevice) | Instrument | Polyphonic stacked-saw synth with two oscillator models, matched against emulators: Super (the Roland JP-8000 Super Saw) and Hyper (the Access Virus TI HyperSaw, with sub and sync). Each mode has that synth's filter (LP/BP/HP, 12/24 dB), with amp and filter envelopes and four displays. [Needs extra mods and a voice setting](#sawmill). | [Preview](previews/sawmill.png) |
 
 ## Install
 
@@ -57,6 +58,20 @@ its folder was removed from Device Folders). The
 mod opens such a project with a pass-through **Missing Device** in the device's place instead. Saving the project
 then replaces the device's settings, so add the device back and reopen without saving to keep them.
 
+## Sawmill
+
+**Required mods**, enabled in Patchbay:
+
+- **Framework: Nitro Devices** (`custom-device-registrar`)
+- [**Devices: Framework Device Help**](https://github.com/fchorney/sp-bitwig-mods/tree/main/framework-device-help)
+- [**Devices: Shader Displays From Knobs**](https://github.com/fchorney/sp-bitwig-mods/releases/tag/shader-knobs-0.1.0-dev.4):
+  draws the displays before the first note
+
+**Voices:** a newly inserted Sawmill has 1 voice. Raise **Voices** in Bitwig's inspector (16 is what it was tested
+with), and save that as the device's default preset to keep it.
+
+Roland, JP-8000, Access and Virus are trademarks of their owners; Sawmill is not affiliated with or endorsed by them.
+
 ## Compatibility
 
 | Device | 6.1.3 / 6.1.4 | 6.1.7 |
@@ -67,3 +82,4 @@ then replaces the device's settings, so add the device back and reopen without s
 | Duckman | macOS 6.1.4: tested | macOS 6.1.7: tested |
 | Delta Chain | macOS 6.1.4: tested | macOS 6.1.7: tested |
 | Sidepiece | macOS 6.1.4: tested | macOS 6.1.7: tested |
+| Sawmill | macOS 6.1.4: tested | macOS 6.1.7: tested |
